@@ -1,0 +1,81 @@
+{
+  "description": "Sample packages to check for discrepancies",
+  "packages": [
+    {
+      "ecosystem": "npm",
+      "name": "lodash",
+      "reason": "Extremely popular, complex dependency tree"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "axios",
+      "reason": "Popular HTTP client with known vulnerabilities"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "express",
+      "reason": "Major web framework with many dependencies"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "react",
+      "reason": "Most popular UI library"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "moment",
+      "reason": "Deprecated library with known issues"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "webpack",
+      "reason": "Build tool with extensive plugin system"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "eslint",
+      "reason": "Linter with many plugins"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "chalk",
+      "reason": "Terminal styling, simple but widely used"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "commander",
+      "reason": "CLI framework"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "debug",
+      "reason": "Debugging utility used everywhere"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "requests",
+      "reason": "Most popular Python HTTP library"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "django",
+      "reason": "Major Python web framework"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "flask",
+      "reason": "Micro web framework"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "numpy",
+      "reason": "Scientific computing foundation"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pyyaml",
+      "reason": "YAML parser with known vulnerabilities"
+    }
+  ]
+}
+
